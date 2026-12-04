@@ -1,5 +1,5 @@
 'use strict';
-var CACHE = 'parking-chp-v3';
+var CACHE = 'parking-chp-v4';
 var ASSETS = [
   './',
   './index.html',
